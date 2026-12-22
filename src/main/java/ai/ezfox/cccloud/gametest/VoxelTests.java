@@ -283,6 +283,8 @@ public final class VoxelTests {
      * chunks, and the route still answers with the terrain from memory and from disk, including a block nobody asked for
      * before the chunk went (the snapshot of the unload). Ores stay stone, claims and the area still apply, a removed
      * mainframe shows nothing, and the purge leaves nothing behind.
+     * Runs alone in {@code cccloud:voxel_restart} because {@code VoxelAreas.load} simulates a server restart and
+     * republishes every saved network as offline, overwriting live maps in concurrent tests.
      */
     public static void lastKnown(GameTestHelper helper) {
         var level = helper.getLevel();

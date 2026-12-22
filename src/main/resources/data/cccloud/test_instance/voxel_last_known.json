@@ -1,6 +1,6 @@
 {
   "type": "minecraft:function",
-  "environment": "minecraft:default",
+  "environment": "cccloud:voxel_restart",
   "function": "cccloud:voxel_last_known",
   "max_ticks": 6000,
   "structure": "cccloud:test_floor"
