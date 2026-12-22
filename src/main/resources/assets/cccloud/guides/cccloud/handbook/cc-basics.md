@@ -8,7 +8,7 @@ navigation:
 
 # CC basics for beginners
 
-New to ComputerCraft? This page explains the few things you need to run a dashboard program. Computers come from **CC: Tweaked** – without it on the server there are none, and this page does not apply ([what works without it](index.md)).
+New to ComputerCraft? The examples on this page use **CC: Tweaked**. For the built-in computers, see [Cloud Computers](computers.md).
 
 ## Shell vs. Lua
 

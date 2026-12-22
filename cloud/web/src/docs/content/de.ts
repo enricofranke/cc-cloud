@@ -7,15 +7,15 @@ export const de: Record<string, string> = {
   // ---------------------------------------------------------------- start
   start: `# Erste Schritte
 
-CC: Cloud bringt deine Maschinen, dein Lager und deinen Redstone – und mit CC: Tweaked deine Computer – auf ein Dashboard in jedem Browser: PC, Tablet oder Handy. Das Dashboard läuft im Mod auf deinem eigenen Minecraft-Server, ganz ohne Konto. Standardmäßig bleibt es in deinem eigenen Netzwerk; von überall erreichst du es mit dem kostenlosen, optionalen [CC: Cloud Connect](#anywhere).
+CC: Cloud bringt deine Maschinen, dein Lager, deinen Redstone und deine Computer auf ein Dashboard in jedem Browser: PC, Tablet oder Handy. Das Dashboard läuft im Mod auf deinem eigenen Minecraft-Server, ganz ohne Konto. Standardmäßig bleibt es in deinem eigenen Netzwerk; von überall erreichst du es mit dem kostenlosen, optionalen [CC: Cloud Connect](#anywhere).
 
-> **Tipp:** Der schnellste Weg: Cloud Mainframe craften, mit Strom versorgen, einen Cloud Uplink an eine Maschine (oder mit CC: Tweaked an einen Computer) setzen, beide mit einer Cloud Link Card verbinden und den Browser koppeln. Das Gerät erscheint automatisch auf dem Dashboard – ganz ohne Code.
+> **Tipp:** Der schnellste Weg: Cloud Mainframe craften, mit Strom versorgen, einen Cloud Uplink an eine Maschine oder einen Cloud Computer setzen, beide mit einer Cloud Link Card verbinden und den Browser koppeln. Das Gerät erscheint automatisch auf dem Dashboard – ganz ohne Code.
 >
 > Du willst nur eine Lampe schalten? Eine **Cloud-Lampe** setzen (oder einen Cloud-Schalter neben deine Redstone-Lampen) und verbinden – sie erscheint als Schalter im Dashboard. Siehe [Redstone-Geräte](/docs/redstone).
 
 ## Installation {#install}
 
-Lege **CC: Cloud** in den \`mods\`-Ordner von Client **und** Server (Minecraft 26.1.2, NeoForge). Im Einzelspieler reicht der Client. **CC: Tweaked** (1.120.0 oder neuer) ist optional: Es bringt programmierbare Computer dazu ([was sich ändert](#cc-tweaked)). Jedes Release hat drei Downloads:
+Lege **CC: Cloud** in den \`mods\`-Ordner von Client **und** Server (Minecraft 26.1.2, NeoForge). Im Einzelspieler reicht der Client. **CC: Tweaked** (1.120.0 oder neuer) ist optional: Es ergänzt die Blöcke und Peripheriegeräte von ComputerCraft ([was sich ändert](#cc-tweaked)). Jedes Release hat drei Downloads:
 
 | Datei | Nimm sie, wenn |
 |---|---|
@@ -27,15 +27,15 @@ Client und Server brauchen **denselben CC: Cloud-Build**. Weicht deiner ab, komm
 
 ### Mit oder ohne CC: Tweaked {#cc-tweaked}
 
-CC: Cloud läuft auch allein. **CC: Tweaked** bringt programmierbare Computer dazu – installier es auf Client und Server (1.120.0 oder neuer), wenn du sie willst. Alles andere funktioniert so oder so gleich:
+Der [Cloud Computer und der Advanced Cloud Computer](/docs/computers) sind in CC: Cloud enthalten. Öffne den Computer per Rechtsklick, schalte ihn ein und gib **help** ein. Mit **edit startup.lua** schreibst du ein Programm für den Systemstart. Bring einen Cloud Uplink an und verbinde ihn mit einem Mainframe, um Terminal und Editor im Browser zu nutzen.
 
 | | Ohne CC: Tweaked | Mit CC: Tweaked |
 |---|---|---|
 | Mainframe, Uplinks, Sonden, Relays, Fiber Cable, Upgrades | ✓ | ✓ |
 | Maschinen-, Energie-, Tank- und Lager-Karten, AE2-/RS-Bridges, Redstone-Geräte, Sensoren | ✓ | ✓ |
 | Dashboard, Regeln, Szenen, Zeitpläne, Vorlagen, Push, Verlauf, Berichte, API, Tablet, Display | ✓ | ✓ |
-| Computer-Karte, Lua-Programme und ihre Widgets (das Peripheral \`cloud_uplink\`) | – | ✓ |
-| Terminal im Browser, Lua-Editor, Skripte hochladen, Installieren aus dem Script Store | – | ✓ |
+| Cloud Computer, Lua-Shell, Browser-Terminal, Editor, Cloud Scripts und WebAssembly | ✓ | ✓ |
+| ComputerCraft-Computer, eigene Lua-Widgets über **cloud_uplink**, Installationen aus dem Script Store | – | ✓ |
 | Peripherie-Karte, Karten für Maschinen im Kabelnetz eines Computers | – | ✓ |
 | CC-Netzwerkkabel und Wired Modems als Verbindung | – | ✓ |
 
@@ -59,7 +59,7 @@ Mit \`cccloud-<version>.jar\` kommen sie von selbst: Beim ersten Start, bevor FT
 | Block / Item | Funktion |
 |---|---|
 | **Cloud Mainframe** | Das Herz einer Basis. Zwei Blöcke hoch. Stellt die Verbindung zum Dashboard her, zeigt den Kopplungscode und verwaltet Geräte. Einer pro Basis oder Team. Braucht FE-Strom. |
-| **Cloud Uplink** | Haftet wie ein Modem an einer Blockseite; an niedrigen oder kleinen Seiten (Stufen, Solarpanels) wird er zum kompakten Modul; oben oder unten braucht er eine volle Fläche. An einem Computer (CC: Tweaked) wird er zur Karte dieses Computers im Dashboard, an einer Maschine zur Karte der Maschine. Reichweite 48 Blöcke bis zum nächsten Mainframe oder Relay, gleiche Dimension. |
+| **Cloud Uplink** | Haftet wie ein Modem an einer Blockseite; an niedrigen oder kleinen Seiten (Stufen, Solarpanels) wird er zum kompakten Modul; oben oder unten braucht er eine volle Fläche. An einem Cloud Computer oder einem Computer von CC: Tweaked wird er zur Karte dieses Computers im Dashboard, an einer Maschine zur Karte der Maschine. Reichweite 48 Blöcke bis zum nächsten Mainframe oder Relay, gleiche Dimension. |
 | **Advanced Cloud Uplink** | Genauso, aber mit 128 Blöcken Reichweite. Über Dimensionen hinweg verbinden [Ender Relays](/docs/network#ranges). |
 | **Cloud-Sonde** | Liest **eine** Maschine bis zu 8 Blöcke entfernt, als säße ein Uplink daran – für eingebaute Maschinen oder wenn jede Seite mit Rohren und Kabeln belegt ist. Teuer; zählt wie zwei Geräte. Siehe *Maschinen ohne freie Seite* weiter unten. |
 | **Cloud Link Card** | Verbindet Uplinks, Bridges und Redstone-Geräte mit einem Mainframe. |
@@ -178,7 +178,7 @@ Wie es weitergeht: [das Dashboard](/docs/dashboard). Eigene Widgets? Mit CC: Twe
   // ------------------------------------------------------------ cc basics
   "cc-basics": `# CC-Grundlagen für Einsteiger
 
-Neu bei ComputerCraft? Hier steht das Wenige, das du für ein Dashboard-Programm brauchst. Die Computer kommen von **CC: Tweaked** – ohne es auf dem Server gibt es keine, und diese Seite gilt nicht ([was ohne funktioniert](/docs/start#cc-tweaked)).
+Neu bei ComputerCraft? Die Beispiele auf dieser Seite verwenden **CC: Tweaked**. Die eingebauten Computer erklären wir unter [Cloud Computer](/docs/computers).
 
 ## Shell oder Lua? {#shell-vs-lua}
 
@@ -236,7 +236,7 @@ Weiter: [Lua-Referenz](/docs/lua) oder die [cloud.ui-Bibliothek](/docs/ui-librar
 
 ## Karten und Widgets {#widgets}
 
-Jeder Uplink wird zu einer **Karte**; [Redstone-Geräte](/docs/redstone) teilen sich eine Karte pro Gruppe. Ein Computer (CC: Tweaked) ohne eigenes Programm zeigt die automatische **Computer-Karte**: Strom, Turn on / Reboot / Shut down und seine sechs Redstone-Seiten (Seite antippen schaltet den Ausgang, die LED zeigt den Eingang; analoge Stärken unter „Advanced“).
+Jeder Uplink wird zu einer **Karte**; [Redstone-Geräte](/docs/redstone) teilen sich eine Karte pro Gruppe. Ein Cloud Computer oder ein Computer von CC: Tweaked ohne eigenes Dashboard-Programm zeigt die automatische **Computer-Karte**: Strom, Turn on / Reboot / Shut down und seine sechs Redstone-Seiten (Seite antippen schaltet den Ausgang, die LED zeigt den Eingang; analoge Stärken unter „Advanced“).
 
 **Maschinen im Kabelnetz des Computers** (CC: Tweaked). Hat der Computer ein Wired Modem mit CC-Netzwerkkabel zu anderen Maschinen (deren Modems eingeschaltet), zeigt der Uplink am Computer auch für jede dieser Maschinen eine Karte – dieselbe Karte, die ein Uplink direkt an der Maschine zeigen würde (Energie, Tanks, Lager-Controller, Mod-Maschinen), mit denselben Bedienelementen und Rechten. Bis zu 8 pro Uplink (Server-Einstellung \`wiredMachineCards\`); eine Maschine mit eigenem Uplink oder eigener Sonde behält diese, und gleichnamige Maschinen unterscheidet der Name, den der Computer für sie nutzt („Energy Cell (energy_cell_2)“). Normale Truhen haben keine Karte.
 
@@ -605,7 +605,7 @@ ${recipe(R.advancedCloudComputer)}
 
 Alles, was ein Programm mit CC: Cloud tun kann. Im Spiel zeigt \`help cloud\` eine Kurzfassung.
 
-> Programme laufen auf Computern von **CC: Tweaked**: Alles auf dieser Seite braucht CC: Tweaked auf dem Server. Ohne es arbeitet CC: Cloud nur mit Maschinen, Lager und Redstone-Geräten ([was sich ändert](/docs/start#cc-tweaked)).
+> Diese Beispiele nutzen das Peripheral **cloud_uplink** auf einem Computer von **CC: Tweaked**. Die eingebauten [Cloud Computer](/docs/computers) haben eine eigene Lua-Shell und ein Terminal.
 
 ## Das Peripheral holen {#peripheral}
 
@@ -1110,13 +1110,13 @@ Die Seite **Produktion** (ein Tab neben Network, oder ⚙ → Produktion) zeigt,
 
 ## Terminal {#terminal}
 
-Braucht CC: Tweaked. Der Button **>_** auf der Karte eines Computers öffnet sein **Terminal** im Browser: der Bildschirm live (Farben bei Advanced-Computern) und deine Tastatur, als stündest du davor. Auf den Bildschirm klicken und tippen; **Terminate** ist Strg+T, **Reboot**, **Shut down** und **Turn on** steuern den Computer. Einfügen schickt die erste Zeile der Zwischenablage. Auf dem Handy ins Feld unter dem Bildschirm tippen und **Enter** drücken.
+Der Button **>_** auf der Karte eines Computers öffnet sein **Terminal** im Browser: der Bildschirm live (Farben bei Advanced-Computern) und deine Tastatur, als stündest du davor. Auf den Bildschirm klicken und tippen; **Terminate** ist Strg+T, **Reboot**, **Shut down** und **Turn on** steuern den Computer. Einfügen schickt die erste Zeile der Zwischenablage. Auf dem Handy ins Feld unter dem Bildschirm tippen und **Enter** drücken.
 
 Braucht das Recht „Terminal“ (Admins) und die Mainframe-PIN, falls eine gesetzt ist; das Öffnen wird protokolliert. Der Server-Admin kann es abschalten (\`terminalEnabled\`) oder Skripte und Terminal für einen Spieler verbieten (\`cccloud.feature.scripts\`).
 
 ## Lua-Editor {#editor}
 
-Braucht CC: Tweaked. Im **</>**-Fenster eines Computers zeigt **Open the editor** alle Dateien und Ordner (bis 8 Ebenen) neben einem Code-Editor mit Lua-Hervorhebung, Zeilennummern, Suche (Strg/⌘ + F) und Rückgängig. **Save** (Strg/⌘ + S) speichert; **Save & run** startet die Datei zusätzlich in einem neuen Tab auf dem Computer. **+ File**, **+ Folder**, Umbenennen/Verschieben (✎) und Löschen (×) arbeiten im Dateibaum.
+Im **</>**-Fenster eines Computers zeigt **Open the editor** alle Dateien und Ordner (bis 8 Ebenen) neben einem Code-Editor mit Lua-Hervorhebung, Zeilennummern, Suche (Strg/⌘ + F) und Rückgängig. **Save** (Strg/⌘ + S) speichert; **Save & run** startet die Datei zusätzlich in einem neuen Tab auf dem Computer. **+ File**, **+ Folder**, Umbenennen/Verschieben (✎) und Löschen (×) arbeiten im Dateibaum.
 
 Wurde die Datei seit dem Öffnen auf dem Computer geändert, fragt das Speichern vor dem Überschreiben. Dateien sind auf 256 KB begrenzt, \`rom\` und Disketten werden nie angefasst, und der Editor braucht dieselben Rechte wie das Hochladen von Skripten (plus die PIN, falls gesetzt).
 `,
@@ -1746,9 +1746,9 @@ Für Server-Besitzer: \`/cccloud version\` zeigt den Build des Servers, das Serv
 - Im Server-Log steht, was passiert ist: Suche nach \`FTB Quests:\` (zum Beispiel \`installQuests = false\`, eine ID, die im Questbuch schon vergeben ist, oder ein Kapitel, das früher gelöscht wurde).
 - Die Quests kommen nur einmal; ein gelöschtes Kapitel kommt nicht wieder. Für einen Neuanfang \`config/cccloud/quests-installed.json\` löschen und neu starten. Siehe [Quests](/docs/start#quests).
 
-## Keine Computer-Karte, kein Terminal, keine Skripte {#no-cc-tweaked}
+## Ich kann im Script Store stöbern, aber keine Skripte installieren {#no-cc-tweaked}
 
-Der Server läuft mit CC: Cloud ohne **CC: Tweaked**. Computer, Lua-Programme, das Terminal, der Lua-Editor, Skript-Uploads und Installationen aus dem Script Store, die Peripherie-Karte und CC-Kabel kommen von CC: Tweaked; alles andere funktioniert ohne. Installier CC: Tweaked (1.120.0 oder neuer) auf Server und Clients und starte neu. Siehe [Mit oder ohne CC: Tweaked](/docs/start#cc-tweaked).
+Programme aus dem Script Store sind für Computer von **CC: Tweaked** geschrieben. Installiere CC: Tweaked ab Version 1.120.0 auf Server und Clients und starte sie neu. Die eingebauten [Cloud Computer](/docs/computers), das Browser-Terminal und der Editor funktionieren auch ohne die Erweiterung. Siehe [Mit oder ohne CC: Tweaked](/docs/start#cc-tweaked).
 
 ## Eine Karte zeigt „Gesperrt – diese Maschine liegt im Claim von …“ {#claims}
 

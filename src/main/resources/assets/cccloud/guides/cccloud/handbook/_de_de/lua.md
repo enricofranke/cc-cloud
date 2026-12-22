@@ -10,7 +10,7 @@ navigation:
 
 Alles, was ein Programm mit CC: Cloud tun kann. Im Spiel zeigt `help cloud` eine Kurzfassung.
 
-> Programme laufen auf Computern von **CC: Tweaked**: Alles auf dieser Seite braucht CC: Tweaked auf dem Server. Ohne es arbeitet CC: Cloud nur mit Maschinen, Lager und Redstone-Geräten ([was sich ändert](index.md)).
+> Diese Beispiele nutzen das Peripheral **cloud_uplink** auf einem Computer von **CC: Tweaked**. Die eingebauten [Cloud Computer](computers.md) haben eine eigene Lua-Shell und ein Terminal.
 
 ## Das Peripheral holen
 

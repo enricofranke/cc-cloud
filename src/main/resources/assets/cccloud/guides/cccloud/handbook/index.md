@@ -16,15 +16,15 @@ item_ids:
 
 # Getting started
 
-CC: Cloud puts your machines, storage and redstone – and with CC: Tweaked your computers – on a dashboard in any browser: PC, tablet or phone. The dashboard runs inside the mod on your own Minecraft server, with no account. By default it stays on your own network; to reach it from anywhere, turn on the free, optional [CC: Cloud Connect](#anywhere).
+CC: Cloud puts your machines, storage, redstone and computers on a dashboard in any browser: PC, tablet or phone. The dashboard runs inside the mod on your own Minecraft server, with no account. By default it stays on your own network; to reach it from anywhere, turn on the free, optional [CC: Cloud Connect](#anywhere).
 
-> **Tip:** The quickest path: craft a Cloud Mainframe, power it, put a Cloud Uplink on a machine (or, with CC: Tweaked, a computer), link the two with a Cloud Link Card and pair your browser. It appears on the dashboard automatically – no code needed.
+> **Tip:** The quickest path: craft a Cloud Mainframe, power it, put a Cloud Uplink on a machine or a Cloud Computer, link the two with a Cloud Link Card and pair your browser. It appears on the dashboard automatically – no code needed.
 >
 > Only want to switch a lamp? Place a **Cloud Lamp** (or a Cloud Switch next to your redstone lamps) and link it – it shows up as a switch on the dashboard. See [Redstone devices](redstone.md).
 
 ## Install
 
-Put **CC: Cloud** into the `mods` folder of the client **and** the server (Minecraft 26.1.2, NeoForge). In singleplayer the client is all you need. **CC: Tweaked** (1.120.0 or newer) is optional: it adds programmable computers ([what changes](#cc-tweaked)). Every release has three downloads:
+Put **CC: Cloud** into the `mods` folder of the client **and** the server (Minecraft 26.1.2, NeoForge). In singleplayer the client is all you need. **CC: Tweaked** (1.120.0 or newer) is optional: it adds the ComputerCraft blocks and peripherals ([what changes](#cc-tweaked)). Every release has three downloads:
 
 | File | Take it when |
 |---|---|
@@ -36,15 +36,15 @@ Client and server need the **same CC: Cloud build**. If yours differs, you are s
 
 ### With or without CC: Tweaked
 
-CC: Cloud runs on its own. **CC: Tweaked** adds programmable computers – install it on the client and the server (1.120.0 or newer) when you want them. Everything else works the same either way:
+CC: Cloud includes the [Cloud Computer and Advanced Cloud Computer](computers.md). Right-click one, turn it on and type **help**. To write a program that runs on boot, type **edit startup.lua**. Attach a Cloud Uplink and link it to a mainframe to use the terminal and editor in your browser.
 
 | | Without CC: Tweaked | With CC: Tweaked |
 |---|---|---|
 | Mainframe, uplinks, probes, relays, Fiber Cable, upgrades | ✓ | ✓ |
 | Machine, energy, tank and storage cards, AE2 / RS bridges, redstone devices, sensors | ✓ | ✓ |
 | Dashboard, rules, scenes, schedules, presets, push, history, reports, API, tablet, display | ✓ | ✓ |
-| Computer card, Lua programs and their widgets (the `cloud_uplink` peripheral) | – | ✓ |
-| Browser terminal, Lua editor, script upload, installing from the Script Store | – | ✓ |
+| Cloud Computers, Lua shell, browser terminal, editor, Cloud Scripts and WebAssembly | ✓ | ✓ |
+| ComputerCraft computers, custom Lua widgets via **cloud_uplink**, Script Store installs | – | ✓ |
 | Peripheral card, cards for machines on a computer's cable network | – | ✓ |
 | CC networking cable and wired modems as links | – | ✓ |
 
@@ -68,7 +68,7 @@ With `cccloud-<version>.jar` they come by themselves: on the first start, before
 | Block / item | What it does |
 |---|---|
 | **Cloud Mainframe** | The heart of a base. Two blocks tall. Hosts the connection to the dashboard, shows the pairing code and manages devices. One per base or team. Needs FE power. |
-| **Cloud Uplink** | Sticks to a block face like a modem; on low or small faces (slab sides, solar panels) it becomes a compact module; on top or bottom it needs a full face. On a computer (CC: Tweaked) it becomes that computer's card on the dashboard; on a machine, the machine's card. Range 48 blocks to the nearest mainframe or relay, same dimension. |
+| **Cloud Uplink** | Sticks to a block face like a modem; on low or small faces (slab sides, solar panels) it becomes a compact module; on top or bottom it needs a full face. On a Cloud Computer or a CC: Tweaked computer it becomes that computer's card on the dashboard; on a machine, the machine's card. Range 48 blocks to the nearest mainframe or relay, same dimension. |
 | **Advanced Cloud Uplink** | Same, but with a range of 128 blocks. To cross dimensions, use [Ender Relays](network.md). |
 | **Cloud Probe** | Reads **one** machine up to 8 blocks away as if an uplink were attached to it – for machines built into walls or with every face taken by pipes and cables. Expensive; counts as two devices. See *Machines without a free face* below. |
 | **Cloud Link Card** | Links uplinks, bridges and redstone devices to a mainframe. |

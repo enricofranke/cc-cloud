@@ -4,6 +4,14 @@ All notable changes to CC: Cloud. Versions before 0.9.0 were development milesto
 
 ## Unreleased
 
+## 1.0.0-beta.2 – 2026-12-22
+
+### Getting started
+- For Minecraft 26.1.2, NeoForge 26.1.2.109+ and Java 25. Install the same build on the server and all clients.
+- Back up your world before upgrading. Keep CC: Tweaked installed if your world uses its blocks or programs.
+- Try the new Cloud Computer with `help` and `edit startup.lua`. Connect it to a mainframe with an uplink to
+  open the terminal in a browser. The advanced model adds colour and mouse input.
+
 ### Cloud Scripts in WebAssembly
 - **Write scripts in AssemblyScript** (TypeScript syntax) and upload the compiled `.wasm` in the dashboard: "New script" →
   "WebAssembly (.wasm)". They use the same `cloud` API as Lua scripts, with the same rights, actions, events, timers and
@@ -41,9 +49,8 @@ All notable changes to CC: Cloud. Versions before 0.9.0 were development milesto
 - **CC: Cloud runs on its own.** Mainframes, uplinks on machines, probes, relays, Fiber Cable, upgrades, every machine,
   storage and redstone card, the bridges, sensors, tablet, display, rules, scenes, presets, reports and the API work
   without CC: Tweaked.
-- **CC: Tweaked adds programmable computers:** the Computer card, Lua programs and their widgets, the browser terminal and
-  editor, script uploads and Script Store installs, the Peripheral card and CC cables. Install it any time; nothing else
-  changes.
+- **CC: Tweaked 1.120.0+** adds ComputerCraft computers, the `cloud_uplink` peripheral for custom widgets,
+  Script Store installs, the Peripheral card and CC cables. Cloud Computers and Cloud Scripts work on their own.
 - **Recipes without CC: Tweaked** use vanilla items in place of the CC parts (Crafter, Chiseled Bookshelf, Observer,
   Tinted Glass, Compass, Clock, End Crystal). With CC: Tweaked the recipes stay as they were. The docs show both, each
   marked; the handbook and JEI show the one the server loaded.

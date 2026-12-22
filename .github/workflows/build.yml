@@ -130,7 +130,7 @@ jobs:
           {
             echo "### Which download?"
             echo ""
-            echo "- **Playing on your own server?** Take \`cccloud-$v.jar\`. Put it into \`mods/\` on the server and the clients (next to CC: Tweaked). With FTB Quests, its quest chapters are added to the quest book once by themselves (\`installQuests = false\` in \`cccloud-server.toml\` turns that off)."
+            echo "- **Playing on your own server?** Take \`cccloud-$v.jar\`. Put it into \`mods/\` on the server and the clients. CC: Tweaked is optional. With FTB Quests, its quest chapters are added to the quest book once by themselves (\`installQuests = false\` in \`cccloud-server.toml\` turns that off)."
             echo "- **Making a modpack?** Take \`cccloud-$v-modpack.jar\` + \`cccloud-quests-atm11-$v.zip\`. The same mod (same id and version), but it never touches the quest book: ship the chapters from the zip in your pack's quest book, as they are or adapted."
             echo ""
             cat changes.md

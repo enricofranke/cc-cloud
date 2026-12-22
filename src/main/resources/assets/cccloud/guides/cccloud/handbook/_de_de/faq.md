@@ -87,9 +87,9 @@ Für Server-Besitzer: `/cccloud version` zeigt den Build des Servers, das Server
 - Im Server-Log steht, was passiert ist: Suche nach `FTB Quests:` (zum Beispiel `installQuests = false`, eine ID, die im Questbuch schon vergeben ist, oder ein Kapitel, das früher gelöscht wurde).
 - Die Quests kommen nur einmal; ein gelöschtes Kapitel kommt nicht wieder. Für einen Neuanfang `config/cccloud/quests-installed.json` löschen und neu starten. Siehe [Quests](index.md).
 
-## Keine Computer-Karte, kein Terminal, keine Skripte
+## Ich kann im Script Store stöbern, aber keine Skripte installieren
 
-Der Server läuft mit CC: Cloud ohne **CC: Tweaked**. Computer, Lua-Programme, das Terminal, der Lua-Editor, Skript-Uploads und Installationen aus dem Script Store, die Peripherie-Karte und CC-Kabel kommen von CC: Tweaked; alles andere funktioniert ohne. Installier CC: Tweaked (1.120.0 oder neuer) auf Server und Clients und starte neu. Siehe [Mit oder ohne CC: Tweaked](index.md).
+Programme aus dem Script Store sind für Computer von **CC: Tweaked** geschrieben. Installiere CC: Tweaked ab Version 1.120.0 auf Server und Clients und starte sie neu. Die eingebauten [Cloud Computer](computers.md), das Browser-Terminal und der Editor funktionieren auch ohne die Erweiterung. Siehe [Mit oder ohne CC: Tweaked](index.md).
 
 ## Eine Karte zeigt „Gesperrt – diese Maschine liegt im Claim von …“
 

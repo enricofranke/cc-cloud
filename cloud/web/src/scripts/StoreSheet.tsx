@@ -327,7 +327,7 @@ function ScriptDetail(props: { conn: MainframeConn; url: string; sc: StoreScript
           <p class="form-ok">✓ {done}</p>
         ) : !ccTweaked() ? (
           <p class="muted small store-no-cct">
-            Needs CC: Tweaked: store scripts run on computers, and this server has none. <DocsLink to="/docs/start#cc-tweaked">More</DocsLink>
+            Install CC: Tweaked on the server and clients to run Script Store programs. <DocsLink to="/docs/start#cc-tweaked">More</DocsLink>
           </p>
         ) : (
           <div class="store-install">

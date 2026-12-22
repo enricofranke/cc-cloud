@@ -8,7 +8,7 @@ navigation:
 
 # CC-Grundlagen für Einsteiger
 
-Neu bei ComputerCraft? Hier steht das Wenige, das du für ein Dashboard-Programm brauchst. Die Computer kommen von **CC: Tweaked** – ohne es auf dem Server gibt es keine, und diese Seite gilt nicht ([was ohne funktioniert](index.md)).
+Neu bei ComputerCraft? Die Beispiele auf dieser Seite verwenden **CC: Tweaked**. Die eingebauten Computer erklären wir unter [Cloud Computer](computers.md).
 
 ## Shell oder Lua?
 

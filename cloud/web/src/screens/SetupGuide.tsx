@@ -21,7 +21,7 @@ while true do
 end`;
 
 export function SetupGuide() {
-  // without CC: Tweaked there are no computers: machines, storage and redstone devices instead
+  // The cloud_uplink widget example below runs on a CC: Tweaked computer.
   const cc = ccTweaked();
   return (
     <div class="setup">
@@ -69,7 +69,7 @@ export function SetupGuide() {
       <p class="muted small setup-note">{t("ps.setupHint")}</p>
       {!cc && (
         <p class="muted small setup-note">
-          Computers and Lua programs need CC: Tweaked, which this server does not have. <DocsLink to="/docs/start#cc-tweaked">What it adds</DocsLink>
+          You can also link a Cloud Computer for a terminal and Lua editor. CC: Tweaked adds ComputerCraft peripherals and Script Store installs. <DocsLink to="/docs/start#cc-tweaked">What it adds</DocsLink>
         </p>
       )}
       {cc && <details class="setup-more">

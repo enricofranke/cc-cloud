@@ -19,10 +19,10 @@ with no account. For the road, the free and optional [CC: Cloud Connect](https:/
 gives it an HTTPS address without port forwarding.
 
 > [!NOTE]
-> CC: Cloud runs on its own. **[CC: Tweaked](https://modrinth.com/mod/cc-tweaked) 1.120.0+** next to it (client and
-> server) adds programmable computers: the Computer card, Lua programs and their widgets, the browser terminal and
-> editor, Script Store installs, the Peripheral card and CC cables. Machines, storage, redstone devices, rules and the
-> rest of the dashboard work without it ([what changes](https://cccloud.dev/en/docs/#cc-tweaked)). For Minecraft 26.1.2
+> CC: Cloud includes its own **Cloud Computers**, Lua shell, browser terminal and editor. Run Lua and
+> [WebAssembly](wasm/assemblyscript/README.md) on a computer or use Cloud Scripts on a mainframe.
+> Add **[CC: Tweaked](https://modrinth.com/mod/cc-tweaked) 1.120.0+** on the client and server for ComputerCraft
+> programs, the `cloud_uplink` peripheral, Script Store installs and CC cables. For Minecraft 26.1.2
 > CC: Tweaked is published on Modrinth only – download it there and put the jar into your `mods/` folder (also when you
 > use the CurseForge app).
 
@@ -82,7 +82,7 @@ gives it an HTTPS address without port forwarding.
 
 ## Quick start
 
-**Download: which file?** Every [release](https://github.com/enricofranke/cc-cloud/releases) has three:
+**Which file should I download?** [1.0.0-beta.2](https://github.com/enricofranke/cc-cloud/releases/tag/v1.0.0-beta.2) includes three files. Install only one jar and use the same build on the server and all clients.
 
 | File | Take it when |
 |---|---|
@@ -91,12 +91,15 @@ gives it an HTTPS address without port forwarding.
 | `cccloud-quests-atm11-<version>.zip` | you make a modpack (or install the quests by hand): the quest chapters for your quest book. |
 
 1. Install **CC: Cloud** (client and server) – from [the download page](https://cccloud.dev/en/download/) or the
-   [releases](https://github.com/enricofranke/cc-cloud/releases) – and, for computers, **[CC: Tweaked](https://modrinth.com/mod/cc-tweaked)**.
+   [GitHub releases](https://github.com/enricofranke/cc-cloud/releases).
 2. Place a **Cloud Mainframe** and give it power (any FE source).
 3. Stick a **Cloud Uplink** on a machine or a computer, and link it with the **Link Card** (right-click the mainframe, then the uplink).
 4. Right-click the mainframe: it shows the dashboard address (e.g. `http://192.168.1.20:8787`) and a pairing code.
 5. Open the address in your browser, enter the code and click **Allow** in the in-game chat or screen. Done – your
    machine or computer shows up as a card.
+
+**Try a Cloud Computer.** Place one, right-click it and type `help`. Use `edit startup.lua` to create a program that
+runs at boot. Attach a Cloud Uplink and link it to your mainframe to use the terminal and editor from the browser.
 
 Want your own dashboard? With CC: Tweaked, run `cloud-demo` on the computer, or start from this:
 
